@@ -1,0 +1,5202 @@
+{
+  "skill_version": "4.3.0",
+  "checks": [
+    {
+      "id": "BASE-A01-CWE-22",
+      "canonical_id": "BASE-A01-CWE-22",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-29",
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-23",
+      "canonical_id": "BASE-A01-CWE-23",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-29",
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-35",
+      "canonical_id": "BASE-A01-CWE-35",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-29",
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-36",
+      "canonical_id": "BASE-A01-CWE-36",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-29",
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-59",
+      "canonical_id": "BASE-A01-CWE-59",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-29",
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-200",
+      "canonical_id": "BASE-A01-CWE-200",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-201",
+      "canonical_id": "BASE-A01-CWE-201",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-219",
+      "canonical_id": "BASE-A01-CWE-219",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-264",
+      "canonical_id": "BASE-A01-CWE-264",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": []
+    },
+    {
+      "id": "BASE-A01-CWE-275",
+      "canonical_id": "BASE-A01-CWE-275",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": []
+    },
+    {
+      "id": "BASE-A01-CWE-276",
+      "canonical_id": "BASE-A01-CWE-276",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-284",
+      "canonical_id": "BASE-A01-CWE-284",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-285",
+      "canonical_id": "BASE-A01-CWE-285",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-352",
+      "canonical_id": "BASE-A01-CWE-352",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-359",
+      "canonical_id": "BASE-A01-CWE-359",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-377",
+      "canonical_id": "BASE-A01-CWE-377",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-402",
+      "canonical_id": "BASE-A01-CWE-402",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-425",
+      "canonical_id": "BASE-A01-CWE-425",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-441",
+      "canonical_id": "BASE-A01-CWE-441",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-497",
+      "canonical_id": "BASE-A01-CWE-497",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-538",
+      "canonical_id": "BASE-A01-CWE-538",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-540",
+      "canonical_id": "BASE-A01-CWE-540",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-548",
+      "canonical_id": "BASE-A01-CWE-548",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-552",
+      "canonical_id": "BASE-A01-CWE-552",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-566",
+      "canonical_id": "BASE-A01-CWE-566",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-601",
+      "canonical_id": "BASE-A01-CWE-601",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-639",
+      "canonical_id": "BASE-A01-CWE-639",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-668",
+      "canonical_id": "BASE-A01-CWE-668",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ",
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-706",
+      "canonical_id": "BASE-A01-CWE-706",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-862",
+      "canonical_id": "BASE-A01-CWE-862",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-863",
+      "canonical_id": "BASE-A01-CWE-863",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-913",
+      "canonical_id": "BASE-A01-CWE-913",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-922",
+      "canonical_id": "BASE-A01-CWE-922",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A01-CWE-1275",
+      "canonical_id": "BASE-A01-CWE-1275",
+      "reference": "references/01-access-control.md",
+      "section": "3.1",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-2",
+      "canonical_id": "BASE-A02-CWE-2",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-15",
+      "canonical_id": "BASE-A02-CWE-15",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-16",
+      "canonical_id": "BASE-A02-CWE-16",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-260",
+      "canonical_id": "BASE-A02-CWE-260",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-315",
+      "canonical_id": "BASE-A02-CWE-315",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-489",
+      "canonical_id": "BASE-A02-CWE-489",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-526",
+      "canonical_id": "BASE-A02-CWE-526",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-541",
+      "canonical_id": "BASE-A02-CWE-541",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-547",
+      "canonical_id": "BASE-A02-CWE-547",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-611",
+      "canonical_id": "BASE-A02-CWE-611",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-614",
+      "canonical_id": "BASE-A02-CWE-614",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-756",
+      "canonical_id": "BASE-A02-CWE-756",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-776",
+      "canonical_id": "BASE-A02-CWE-776",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-942",
+      "canonical_id": "BASE-A02-CWE-942",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-1004",
+      "canonical_id": "BASE-A02-CWE-1004",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "BASE-A02-CWE-1174",
+      "canonical_id": "BASE-A02-CWE-1174",
+      "reference": "references/02-misconfiguration.md",
+      "section": "3.2",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-494",
+      "canonical_id": "BASE-A03-CWE-494",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-506",
+      "canonical_id": "BASE-A03-CWE-506",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-829",
+      "canonical_id": "BASE-A03-CWE-829",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-1104",
+      "canonical_id": "BASE-A03-CWE-1104",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-1329",
+      "canonical_id": "BASE-A03-CWE-1329",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-1357",
+      "canonical_id": "BASE-A03-CWE-1357",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-1395",
+      "canonical_id": "BASE-A03-CWE-1395",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "BASE-A03-CWE-1426",
+      "canonical_id": "BASE-A03-CWE-1426",
+      "reference": "references/03-supply-chain.md",
+      "section": "3.3",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-261",
+      "canonical_id": "BASE-A04-CWE-261",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-319",
+      "canonical_id": "BASE-A04-CWE-319",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO",
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-321",
+      "canonical_id": "BASE-A04-CWE-321",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-323",
+      "canonical_id": "BASE-A04-CWE-323",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-326",
+      "canonical_id": "BASE-A04-CWE-326",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-327",
+      "canonical_id": "BASE-A04-CWE-327",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-328",
+      "canonical_id": "BASE-A04-CWE-328",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-330",
+      "canonical_id": "BASE-A04-CWE-330",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-338",
+      "canonical_id": "BASE-A04-CWE-338",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-340",
+      "canonical_id": "BASE-A04-CWE-340",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-347",
+      "canonical_id": "BASE-A04-CWE-347",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-759",
+      "canonical_id": "BASE-A04-CWE-759",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-760",
+      "canonical_id": "BASE-A04-CWE-760",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-916",
+      "canonical_id": "BASE-A04-CWE-916",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-1204",
+      "canonical_id": "BASE-A04-CWE-1204",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A04-CWE-1240",
+      "canonical_id": "BASE-A04-CWE-1240",
+      "reference": "references/04-cryptography.md",
+      "section": "3.4",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-20",
+      "canonical_id": "BASE-A05-CWE-20",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-74",
+      "canonical_id": "BASE-A05-CWE-74",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-77",
+      "canonical_id": "BASE-A05-CWE-77",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-78",
+      "canonical_id": "BASE-A05-CWE-78",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-79",
+      "canonical_id": "BASE-A05-CWE-79",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-88",
+      "canonical_id": "BASE-A05-CWE-88",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-89",
+      "canonical_id": "BASE-A05-CWE-89",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-28",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-90",
+      "canonical_id": "BASE-A05-CWE-90",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-91",
+      "canonical_id": "BASE-A05-CWE-91",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-93",
+      "canonical_id": "BASE-A05-CWE-93",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-94",
+      "canonical_id": "BASE-A05-CWE-94",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-95",
+      "canonical_id": "BASE-A05-CWE-95",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-113",
+      "canonical_id": "BASE-A05-CWE-113",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-116",
+      "canonical_id": "BASE-A05-CWE-116",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-117",
+      "canonical_id": "BASE-A05-CWE-117",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-138",
+      "canonical_id": "BASE-A05-CWE-138",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-184",
+      "canonical_id": "BASE-A05-CWE-184",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-470",
+      "canonical_id": "BASE-A05-CWE-470",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-471",
+      "canonical_id": "BASE-A05-CWE-471",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": []
+    },
+    {
+      "id": "BASE-A05-CWE-643",
+      "canonical_id": "BASE-A05-CWE-643",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-644",
+      "canonical_id": "BASE-A05-CWE-644",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-917",
+      "canonical_id": "BASE-A05-CWE-917",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-943",
+      "canonical_id": "BASE-A05-CWE-943",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-28",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-1236",
+      "canonical_id": "BASE-A05-CWE-1236",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A05-CWE-1336",
+      "canonical_id": "BASE-A05-CWE-1336",
+      "reference": "references/05-injection.md",
+      "section": "3.5",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-73",
+      "canonical_id": "BASE-A06-CWE-73",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-183",
+      "canonical_id": "BASE-A06-CWE-183",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-209",
+      "canonical_id": "BASE-A06-CWE-209",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-256",
+      "canonical_id": "BASE-A06-CWE-256",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-257",
+      "canonical_id": "BASE-A06-CWE-257",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-269",
+      "canonical_id": "BASE-A06-CWE-269",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-280",
+      "canonical_id": "BASE-A06-CWE-280",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-36",
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-311",
+      "canonical_id": "BASE-A06-CWE-311",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-312",
+      "canonical_id": "BASE-A06-CWE-312",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-362",
+      "canonical_id": "BASE-A06-CWE-362",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-31",
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-434",
+      "canonical_id": "BASE-A06-CWE-434",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-501",
+      "canonical_id": "BASE-A06-CWE-501",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-522",
+      "canonical_id": "BASE-A06-CWE-522",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-525",
+      "canonical_id": "BASE-A06-CWE-525",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-38",
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-598",
+      "canonical_id": "BASE-A06-CWE-598",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-602",
+      "canonical_id": "BASE-A06-CWE-602",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-693",
+      "canonical_id": "BASE-A06-CWE-693",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-799",
+      "canonical_id": "BASE-A06-CWE-799",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-807",
+      "canonical_id": "BASE-A06-CWE-807",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-840",
+      "canonical_id": "BASE-A06-CWE-840",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-841",
+      "canonical_id": "BASE-A06-CWE-841",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-31",
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-1021",
+      "canonical_id": "BASE-A06-CWE-1021",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "BASE-A06-CWE-1173",
+      "canonical_id": "BASE-A06-CWE-1173",
+      "reference": "references/06-insecure-design.md",
+      "section": "3.6",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-259",
+      "canonical_id": "BASE-A07-CWE-259",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-287",
+      "canonical_id": "BASE-A07-CWE-287",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-288",
+      "canonical_id": "BASE-A07-CWE-288",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-295",
+      "canonical_id": "BASE-A07-CWE-295",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-306",
+      "canonical_id": "BASE-A07-CWE-306",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-27",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-307",
+      "canonical_id": "BASE-A07-CWE-307",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-308",
+      "canonical_id": "BASE-A07-CWE-308",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-384",
+      "canonical_id": "BASE-A07-CWE-384",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-27",
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-521",
+      "canonical_id": "BASE-A07-CWE-521",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-613",
+      "canonical_id": "BASE-A07-CWE-613",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-27",
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-620",
+      "canonical_id": "BASE-A07-CWE-620",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-640",
+      "canonical_id": "BASE-A07-CWE-640",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-27",
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-798",
+      "canonical_id": "BASE-A07-CWE-798",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-1390",
+      "canonical_id": "BASE-A07-CWE-1390",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A07-CWE-1392",
+      "canonical_id": "BASE-A07-CWE-1392",
+      "reference": "references/07-authentication.md",
+      "section": "3.7",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-345",
+      "canonical_id": "BASE-A08-CWE-345",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-346",
+      "canonical_id": "BASE-A08-CWE-346",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-347",
+      "canonical_id": "BASE-A08-CWE-347",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-494",
+      "canonical_id": "BASE-A08-CWE-494",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-502",
+      "canonical_id": "BASE-A08-CWE-502",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-565",
+      "canonical_id": "BASE-A08-CWE-565",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-784",
+      "canonical_id": "BASE-A08-CWE-784",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-829",
+      "canonical_id": "BASE-A08-CWE-829",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-830",
+      "canonical_id": "BASE-A08-CWE-830",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-1104",
+      "canonical_id": "BASE-A08-CWE-1104",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "BASE-A08-CWE-1357",
+      "canonical_id": "BASE-A08-CWE-1357",
+      "reference": "references/08-integrity.md",
+      "section": "3.8",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BASE-A09-CWE-117",
+      "canonical_id": "BASE-A09-CWE-117",
+      "reference": "references/09-logging.md",
+      "section": "3.9",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "BASE-A09-CWE-223",
+      "canonical_id": "BASE-A09-CWE-223",
+      "reference": "references/09-logging.md",
+      "section": "3.9",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "LOGGING"
+      ]
+    },
+    {
+      "id": "BASE-A09-CWE-532",
+      "canonical_id": "BASE-A09-CWE-532",
+      "reference": "references/09-logging.md",
+      "section": "3.9",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-35",
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BASE-A09-CWE-778",
+      "canonical_id": "BASE-A09-CWE-778",
+      "reference": "references/09-logging.md",
+      "section": "3.9",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-35",
+      "oracle_template_candidates": [
+        "LOGGING"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-248",
+      "canonical_id": "BASE-A10-CWE-248",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-252",
+      "canonical_id": "BASE-A10-CWE-252",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-369",
+      "canonical_id": "BASE-A10-CWE-369",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-390",
+      "canonical_id": "BASE-A10-CWE-390",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-391",
+      "canonical_id": "BASE-A10-CWE-391",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-393",
+      "canonical_id": "BASE-A10-CWE-393",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-703",
+      "canonical_id": "BASE-A10-CWE-703",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-754",
+      "canonical_id": "BASE-A10-CWE-754",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "BASE-A10-CWE-755",
+      "canonical_id": "BASE-A10-CWE-755",
+      "reference": "references/10-exceptional-conditions.md",
+      "section": "3.10",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "FX-01",
+      "canonical_id": "FX-01",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-02",
+      "canonical_id": "FX-02",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-03",
+      "canonical_id": "FX-03",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-04",
+      "canonical_id": "FX-04",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-05",
+      "canonical_id": "FX-05",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-06",
+      "canonical_id": "FX-06",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-07",
+      "canonical_id": "FX-07",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": []
+    },
+    {
+      "id": "FX-08",
+      "canonical_id": "FX-08",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": []
+    },
+    {
+      "id": "FX-09",
+      "canonical_id": "FX-09",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-10",
+      "canonical_id": "FX-10",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-11",
+      "canonical_id": "FX-11",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-12",
+      "canonical_id": "FX-12",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-13",
+      "canonical_id": "FX-13",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-14",
+      "canonical_id": "FX-14",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-15",
+      "canonical_id": "FX-15",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-16",
+      "canonical_id": "FX-16",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-17",
+      "canonical_id": "FX-17",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-18",
+      "canonical_id": "FX-18",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-19",
+      "canonical_id": "FX-19",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-20",
+      "canonical_id": "FX-20",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "FX-21",
+      "canonical_id": "FX-21",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "FX-22",
+      "canonical_id": "FX-22",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-23",
+      "canonical_id": "FX-23",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-24",
+      "canonical_id": "FX-24",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-25",
+      "canonical_id": "FX-25",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-26",
+      "canonical_id": "FX-26",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-27",
+      "canonical_id": "FX-27",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-28",
+      "canonical_id": "FX-28",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-29",
+      "canonical_id": "FX-29",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-30",
+      "canonical_id": "FX-30",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-31",
+      "canonical_id": "FX-31",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-32",
+      "canonical_id": "FX-32",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-33",
+      "canonical_id": "FX-33",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-34",
+      "canonical_id": "FX-34",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "FX-35",
+      "canonical_id": "FX-35",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-36",
+      "canonical_id": "FX-36",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-37",
+      "canonical_id": "FX-37",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "FX-38",
+      "canonical_id": "FX-38",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "FX-39",
+      "canonical_id": "FX-39",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "FX-40",
+      "canonical_id": "FX-40",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "FX-41",
+      "canonical_id": "FX-41",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "FX-42",
+      "canonical_id": "FX-42",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "FX-43",
+      "canonical_id": "FX-43",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "FX-44",
+      "canonical_id": "FX-44",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "FX-45",
+      "canonical_id": "FX-45",
+      "reference": "references/11-frontend-security.md",
+      "section": "3.11",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "API1:2023",
+      "canonical_id": "API1:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "API2:2023",
+      "canonical_id": "API2:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-27",
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "API3:2023",
+      "canonical_id": "API3:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "API4:2023",
+      "canonical_id": "API4:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "API5:2023",
+      "canonical_id": "API5:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "API6:2023",
+      "canonical_id": "API6:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "API7:2023",
+      "canonical_id": "API7:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-30",
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "API8:2023",
+      "canonical_id": "API8:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "API9:2023",
+      "canonical_id": "API9:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "API10:2023",
+      "canonical_id": "API10:2023",
+      "reference": "references/12-api-security.md",
+      "section": "3.12",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "LLM01:2025",
+      "canonical_id": "LLM01:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "LLM02:2025",
+      "canonical_id": "LLM02:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "LLM03:2025",
+      "canonical_id": "LLM03:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "LLM04:2025",
+      "canonical_id": "LLM04:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "LLM05:2025",
+      "canonical_id": "LLM05:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "LLM06:2025",
+      "canonical_id": "LLM06:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "LLM07:2025",
+      "canonical_id": "LLM07:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "LLM08:2025",
+      "canonical_id": "LLM08:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "LLM09:2025",
+      "canonical_id": "LLM09:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "LLM10:2025",
+      "canonical_id": "LLM10:2025",
+      "reference": "references/13-llm-2025.md",
+      "section": "3.13",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "VC-01",
+      "canonical_id": "VC-01",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-02",
+      "canonical_id": "VC-02",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-03",
+      "canonical_id": "VC-03",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-04",
+      "canonical_id": "VC-04",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-05",
+      "canonical_id": "VC-05",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-06",
+      "canonical_id": "VC-06",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "VC-07",
+      "canonical_id": "VC-07",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "VC-08",
+      "canonical_id": "VC-08",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "VC-09",
+      "canonical_id": "VC-09",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "VC-10",
+      "canonical_id": "VC-10",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "VC-11",
+      "canonical_id": "VC-11",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "VC-12",
+      "canonical_id": "VC-12",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "VC-13",
+      "canonical_id": "VC-13",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-14",
+      "canonical_id": "VC-14",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "VC-15",
+      "canonical_id": "VC-15",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "VC-16",
+      "canonical_id": "VC-16",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "VC-17",
+      "canonical_id": "VC-17",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CRYPTO"
+      ]
+    },
+    {
+      "id": "VC-18",
+      "canonical_id": "VC-18",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "VC-19",
+      "canonical_id": "VC-19",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "VC-20",
+      "canonical_id": "VC-20",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "VC-21",
+      "canonical_id": "VC-21",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "VC-22",
+      "canonical_id": "VC-22",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "VC-23",
+      "canonical_id": "VC-23",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "VC-24",
+      "canonical_id": "VC-24",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-32",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "VC-25",
+      "canonical_id": "VC-25",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-26",
+      "canonical_id": "VC-26",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-28",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "VC-27",
+      "canonical_id": "VC-27",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-28",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "VC-28",
+      "canonical_id": "VC-28",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "VC-29",
+      "canonical_id": "VC-29",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "VC-30",
+      "canonical_id": "VC-30",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "VC-31",
+      "canonical_id": "VC-31",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "VC-32",
+      "canonical_id": "VC-32",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "VC-33",
+      "canonical_id": "VC-33",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-29",
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "VC-34",
+      "canonical_id": "VC-34",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-30",
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "VC-35",
+      "canonical_id": "VC-35",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "VC-36",
+      "canonical_id": "VC-36",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-37",
+      "canonical_id": "VC-04",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-38",
+      "canonical_id": "VC-38",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "VC-39",
+      "canonical_id": "VC-39",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "VC-40",
+      "canonical_id": "VC-40",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "VC-41",
+      "canonical_id": "VC-41",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "VC-42",
+      "canonical_id": "VC-42",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "VC-43",
+      "canonical_id": "VC-43",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "VC-44",
+      "canonical_id": "VC-44",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "VC-45",
+      "canonical_id": "VC-45",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "VC-46",
+      "canonical_id": "VC-46",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "VC-47",
+      "canonical_id": "VC-47",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "VC-48",
+      "canonical_id": "VC-48",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-49",
+      "canonical_id": "VC-49",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VC-50",
+      "canonical_id": "VC-50",
+      "reference": "references/14-vibe-coding.md",
+      "section": "3.14",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "DT-01",
+      "canonical_id": "DT-01",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-01",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-02",
+      "canonical_id": "DT-02",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-02",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-03",
+      "canonical_id": "DT-03",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-03",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-04",
+      "canonical_id": "DT-04",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-04",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-05",
+      "canonical_id": "DT-05",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-05",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-06",
+      "canonical_id": "DT-06",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-06",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-07",
+      "canonical_id": "DT-07",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-07",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-08",
+      "canonical_id": "DT-08",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-08",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-09",
+      "canonical_id": "DT-09",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-09",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-10",
+      "canonical_id": "DT-10",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-10",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-11",
+      "canonical_id": "DT-11",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-11",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-12",
+      "canonical_id": "DT-12",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-12",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-13",
+      "canonical_id": "DT-13",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-13",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-14",
+      "canonical_id": "DT-14",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-14",
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "DT-15",
+      "canonical_id": "DT-15",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-15",
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "DT-16",
+      "canonical_id": "DT-16",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-16",
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "DT-17",
+      "canonical_id": "DT-17",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-17",
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "DT-18",
+      "canonical_id": "DT-18",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-18",
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "DT-19",
+      "canonical_id": "DT-19",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-19",
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "DT-20",
+      "canonical_id": "DT-20",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-20",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-21",
+      "canonical_id": "DT-21",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-21",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-22",
+      "canonical_id": "DT-22",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-22",
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "DT-23",
+      "canonical_id": "DT-23",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-23",
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "DT-24",
+      "canonical_id": "DT-24",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-24",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-25",
+      "canonical_id": "DT-25",
+      "reference": "references/15-dynamic-tests.md",
+      "section": "3.15",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-25",
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "PY-01",
+      "canonical_id": "PY-01",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "PY-02",
+      "canonical_id": "PY-02",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "PY-03",
+      "canonical_id": "PY-03",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "PY-04",
+      "canonical_id": "PY-04",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "PY-05",
+      "canonical_id": "PY-05",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "PY-06",
+      "canonical_id": "PY-06",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "PY-07",
+      "canonical_id": "PY-07",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "PY-08",
+      "canonical_id": "PY-08",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "PY-09",
+      "canonical_id": "PY-09",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "WEB-01",
+      "canonical_id": "WEB-01",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "WEB-02",
+      "canonical_id": "WEB-02",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "WEB-03",
+      "canonical_id": "WEB-03",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "WEB-04",
+      "canonical_id": "WEB-04",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "WEB-05",
+      "canonical_id": "WEB-05",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "DB-01",
+      "canonical_id": "DB-01",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "DB-02",
+      "canonical_id": "DB-02",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "DB-03",
+      "canonical_id": "DB-03",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "DB-04",
+      "canonical_id": "DB-04",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "DB-05",
+      "canonical_id": "DB-05",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "DB-06",
+      "canonical_id": "DB-06",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "SB-01",
+      "canonical_id": "SB-01",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "SB-02",
+      "canonical_id": "SB-02",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "SB-03",
+      "canonical_id": "SB-03",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "SB-04",
+      "canonical_id": "SB-04",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "SB-05",
+      "canonical_id": "SB-05",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "TEN-01",
+      "canonical_id": "TEN-01",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "TEN-02",
+      "canonical_id": "TEN-02",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "TEN-03",
+      "canonical_id": "TEN-03",
+      "reference": "references/16-technology-profiles.md",
+      "section": "3.16",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "INF-01",
+      "canonical_id": "INF-01",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "INF-02",
+      "canonical_id": "INF-02",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "INF-03",
+      "canonical_id": "INF-03",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "SUPPLY"
+      ]
+    },
+    {
+      "id": "INF-04",
+      "canonical_id": "INF-04",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "INF-05",
+      "canonical_id": "INF-05",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "INF-06",
+      "canonical_id": "INF-06",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "INF-07",
+      "canonical_id": "INF-07",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "INF-08",
+      "canonical_id": "INF-08",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "INF-09",
+      "canonical_id": "INF-09",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "CI-01",
+      "canonical_id": "CI-01",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "CI-02",
+      "canonical_id": "CI-02",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "CI-03",
+      "canonical_id": "CI-03",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "CI-04",
+      "canonical_id": "CI-04",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "INT-01",
+      "canonical_id": "INT-01",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "INT-02",
+      "canonical_id": "INT-02",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "INT-03",
+      "canonical_id": "INT-03",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "INT-04",
+      "canonical_id": "INT-04",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "INT-05",
+      "canonical_id": "INT-05",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "BUS-01",
+      "canonical_id": "BUS-01",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BUS-02",
+      "canonical_id": "BUS-02",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BUS-03",
+      "canonical_id": "BUS-03",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BUS-04",
+      "canonical_id": "BUS-04",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "BUS-05",
+      "canonical_id": "BUS-05",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BUS-06",
+      "canonical_id": "BUS-06",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BUS-07",
+      "canonical_id": "BUS-07",
+      "reference": "references/17-infrastructure-integrations-business.md",
+      "section": "3.17",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "LOGGING"
+      ]
+    },
+    {
+      "id": "AI-01",
+      "canonical_id": "AI-01",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "AI-02",
+      "canonical_id": "AI-02",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "AI-03",
+      "canonical_id": "AI-03",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "AI-04",
+      "canonical_id": "AI-04",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "AI-05",
+      "canonical_id": "AI-05",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "AI-06",
+      "canonical_id": "AI-06",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "AI-07",
+      "canonical_id": "AI-07",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "AI-08",
+      "canonical_id": "AI-08",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "AI-09",
+      "canonical_id": "AI-09",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "AI-10",
+      "canonical_id": "AI-10",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "AG-01",
+      "canonical_id": "AG-01",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "AG-02",
+      "canonical_id": "AG-02",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "AG-03",
+      "canonical_id": "AG-03",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "AG-04",
+      "canonical_id": "AG-04",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "AG-05",
+      "canonical_id": "AG-05",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "AG-06",
+      "canonical_id": "AG-06",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "AG-07",
+      "canonical_id": "AG-07",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "AG-08",
+      "canonical_id": "AG-08",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "AG-09",
+      "canonical_id": "AG-09",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "AG-10",
+      "canonical_id": "AG-10",
+      "reference": "references/18-llm-agentic-2026.md",
+      "section": "3.18",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "DT-26",
+      "canonical_id": "DT-26",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-26",
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "DT-27",
+      "canonical_id": "DT-27",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-27",
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "DT-28",
+      "canonical_id": "DT-28",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-28",
+      "oracle_template_candidates": [
+        "FLOW"
+      ]
+    },
+    {
+      "id": "DT-29",
+      "canonical_id": "DT-29",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-29",
+      "oracle_template_candidates": [
+        "FILES"
+      ]
+    },
+    {
+      "id": "DT-30",
+      "canonical_id": "DT-30",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-30",
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "DT-31",
+      "canonical_id": "DT-31",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-31",
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "DT-32",
+      "canonical_id": "DT-32",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-32",
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "DT-33",
+      "canonical_id": "DT-33",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-33",
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "DT-34",
+      "canonical_id": "DT-34",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-34",
+      "oracle_template_candidates": [
+        "BUSINESS"
+      ]
+    },
+    {
+      "id": "DT-35",
+      "canonical_id": "DT-35",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-35",
+      "oracle_template_candidates": [
+        "LOGGING"
+      ]
+    },
+    {
+      "id": "DT-36",
+      "canonical_id": "DT-36",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-36",
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "DT-37",
+      "canonical_id": "DT-37",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-37",
+      "oracle_template_candidates": [
+        "AGENT"
+      ]
+    },
+    {
+      "id": "DT-38",
+      "canonical_id": "DT-38",
+      "reference": "references/19-dynamic-oracles.md",
+      "section": "3.19",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": "DT-38",
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "DEP-01",
+      "canonical_id": "DEP-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "DEP-02",
+      "canonical_id": "DEP-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "DEP-03",
+      "canonical_id": "DEP-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "DEP-04",
+      "canonical_id": "DEP-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "DEP-05",
+      "canonical_id": "DEP-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "DEP-06",
+      "canonical_id": "DEP-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "DEP-07",
+      "canonical_id": "DEP-07",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "LOGGING"
+      ]
+    },
+    {
+      "id": "DEP-08",
+      "canonical_id": "DEP-08",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "DEP-09",
+      "canonical_id": "DEP-09",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "DEP-10",
+      "canonical_id": "DEP-10",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "VER-01",
+      "canonical_id": "VER-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "VER-02",
+      "canonical_id": "VER-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "VER-03",
+      "canonical_id": "VER-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "VER-04",
+      "canonical_id": "VER-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "VER-05",
+      "canonical_id": "VER-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "VER-06",
+      "canonical_id": "VER-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "REN-01",
+      "canonical_id": "REN-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "REN-02",
+      "canonical_id": "REN-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "REN-03",
+      "canonical_id": "REN-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "REN-04",
+      "canonical_id": "REN-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "REN-05",
+      "canonical_id": "REN-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "REN-06",
+      "canonical_id": "REN-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "NET-01",
+      "canonical_id": "NET-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "NET-02",
+      "canonical_id": "NET-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "NET-03",
+      "canonical_id": "NET-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "NET-04",
+      "canonical_id": "NET-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "NET-05",
+      "canonical_id": "NET-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DESTINATION"
+      ]
+    },
+    {
+      "id": "NET-06",
+      "canonical_id": "NET-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "RAI-01",
+      "canonical_id": "RAI-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "RAI-02",
+      "canonical_id": "RAI-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "RAI-03",
+      "canonical_id": "RAI-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "RAI-04",
+      "canonical_id": "RAI-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "RAI-05",
+      "canonical_id": "RAI-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "CLF-01",
+      "canonical_id": "CLF-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "CLF-02",
+      "canonical_id": "CLF-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "CLF-03",
+      "canonical_id": "CLF-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "CLF-04",
+      "canonical_id": "CLF-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "CLF-05",
+      "canonical_id": "CLF-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "CLF-06",
+      "canonical_id": "CLF-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "CLF-07",
+      "canonical_id": "CLF-07",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "FIR-01",
+      "canonical_id": "FIR-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "FIR-02",
+      "canonical_id": "FIR-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "FIR-03",
+      "canonical_id": "FIR-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "FIR-04",
+      "canonical_id": "FIR-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "FIR-05",
+      "canonical_id": "FIR-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "FIR-06",
+      "canonical_id": "FIR-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "SUP-01",
+      "canonical_id": "SUP-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "SUP-02",
+      "canonical_id": "SUP-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "SUP-03",
+      "canonical_id": "SUP-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "SUP-04",
+      "canonical_id": "SUP-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "SUP-05",
+      "canonical_id": "SUP-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "SUP-06",
+      "canonical_id": "SUP-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "NEO-01",
+      "canonical_id": "NEO-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "NEO-02",
+      "canonical_id": "NEO-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "NEO-03",
+      "canonical_id": "NEO-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "NEO-04",
+      "canonical_id": "NEO-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "AMP-01",
+      "canonical_id": "AMP-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "AMP-02",
+      "canonical_id": "AMP-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "AMP-03",
+      "canonical_id": "AMP-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "AMP-04",
+      "canonical_id": "AMP-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "AMP-05",
+      "canonical_id": "AMP-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "FLY-01",
+      "canonical_id": "FLY-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "FLY-02",
+      "canonical_id": "FLY-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "FLY-03",
+      "canonical_id": "FLY-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "FLY-04",
+      "canonical_id": "FLY-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "REP-01",
+      "canonical_id": "REP-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "REP-02",
+      "canonical_id": "REP-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "REP-03",
+      "canonical_id": "REP-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "REP-04",
+      "canonical_id": "REP-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "LOV-01",
+      "canonical_id": "LOV-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "LOV-02",
+      "canonical_id": "LOV-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "LOV-03",
+      "canonical_id": "LOV-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "LOV-04",
+      "canonical_id": "LOV-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    },
+    {
+      "id": "BLT-01",
+      "canonical_id": "BLT-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BLT-02",
+      "canonical_id": "BLT-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "DATA"
+      ]
+    },
+    {
+      "id": "BLT-03",
+      "canonical_id": "BLT-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHZ"
+      ]
+    },
+    {
+      "id": "BLT-04",
+      "canonical_id": "BLT-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "XPL-01",
+      "canonical_id": "XPL-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "AUTHN"
+      ]
+    },
+    {
+      "id": "XPL-02",
+      "canonical_id": "XPL-02",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "XPL-03",
+      "canonical_id": "XPL-03",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "BROWSER"
+      ]
+    },
+    {
+      "id": "XPL-04",
+      "canonical_id": "XPL-04",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "ISOLATION"
+      ]
+    },
+    {
+      "id": "XPL-05",
+      "canonical_id": "XPL-05",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "INTEGRITY"
+      ]
+    },
+    {
+      "id": "XPL-06",
+      "canonical_id": "XPL-06",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "FAILURE"
+      ]
+    },
+    {
+      "id": "OTH-01",
+      "canonical_id": "OTH-01",
+      "reference": "references/21-managed-platforms.md",
+      "section": "3.22",
+      "oracle_policy": "target_specific_required",
+      "candidate_oracle_id": null,
+      "oracle_template_candidates": [
+        "CONFIG"
+      ]
+    }
+  ],
+  "reference_files": {
+    "references/01-access-control.md": "16268edb29d7d7d116a7b73a24a83ed00cd786e85ae5c5b0fd0100cc8d0b8486",
+    "references/02-misconfiguration.md": "87933a1451c6d31810601450f99c6b2b82031bae1e8973972a44c5caabbca36a",
+    "references/03-supply-chain.md": "b681d4874a8be88be392a6d08a618236d677ff4883869e2d8db954d1ea49ad23",
+    "references/04-cryptography.md": "ea9340ad7529009ed85d04529ed8ed38f5020c949692bd903458d66ca8430cec",
+    "references/05-injection.md": "b36f03d1e2d5c9f88a8b65b11969ea9c6236c84b8715b65bc803b562d0da3452",
+    "references/06-insecure-design.md": "14e56ddc0806814e1b0ef468676117c2dc07cf59a02f48823b6b2392e9744483",
+    "references/07-authentication.md": "418fa8ac86442cb01303e3cc27bc205584e8826f98d01315222430bce324359c",
+    "references/08-integrity.md": "877ee45c1d0d05d8c3bfcd8c80d7edff7f733257a3b37e73763c9f0021598cd7",
+    "references/09-logging.md": "15cb83eda41f4c2f19763035fa9d43b3a038f3149230b97174aed4b11b2937d2",
+    "references/10-exceptional-conditions.md": "d2fff5a288a3033474c290182404d70389e569e94ca9b39a688e96d9d111c096",
+    "references/11-frontend-security.md": "eb0fde70e67667e61687c02ca362bb8eaa1202fab213f049d5791c3252df4937",
+    "references/12-api-security.md": "52ad1694e3532fef510c4c3b917275158816b6342bf5d34167d91b2d92127d4f",
+    "references/13-llm-2025.md": "ee962a761b06a78949fbcd6648080fe24b46716360f727b5744f87b4ac72d24b",
+    "references/14-vibe-coding.md": "58eab83f5428d051ece5741365ee4ed0173c4b8c361726986c1da840320362ea",
+    "references/15-dynamic-tests.md": "1de9bcde0bb6ac158da1029d298a9b2423958a148be93a9d1e3cf00e78dd4cac",
+    "references/16-technology-profiles.md": "7b5f1fc67ae91104331cee2abce14e9c546a92708c16a93dbfff0734802a847b",
+    "references/17-infrastructure-integrations-business.md": "c6c220a2c788862f53e9720a48d63dc578a0cf560b8abeedf72d4830431d9352",
+    "references/18-llm-agentic-2026.md": "894bfd6897b76a27835b576b0ecafcb7a3bf81031fa9fa39570bbe6c664f2779",
+    "references/19-dynamic-oracles.md": "8c06b0e264dc0e683a77c67decef0d6c8813a53e5cad9b8350d393ed4be7370d",
+    "references/20-oracle-protocol.md": "1509aa8bcda3e3b22e2afb249e5aecf307341c0a645e44c8a3bb427fae59a995",
+    "references/21-managed-platforms.md": "538f178453217f1718ed2a7892545eac05db0c2f6278cd58d68a51521d9dd9bc"
+  },
+  "oracle_library_sha256": "f11883c0c83a288ac1e34bd06cbbe5a4be64de637670f214ad545243e1ccf740"
+}

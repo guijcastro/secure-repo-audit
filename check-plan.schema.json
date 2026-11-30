@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "audit_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "snapshot_sha256": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "catalog_sha256": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "inventory_complete": {
+      "type": "boolean"
+    },
+    "revisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "recorded_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "added_units": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "check_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "target_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "applicability": {
+                  "enum": [
+                    "applicable",
+                    "not_applicable",
+                    "unknown"
+                  ]
+                },
+                "rationale": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "oracle": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "property": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "method": {
+                          "enum": [
+                            "static",
+                            "configuration",
+                            "dependency",
+                            "manual",
+                            "dynamic"
+                          ]
+                        },
+                        "violation_criterion": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "secure_criterion": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "preconditions": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 1,
+                          "uniqueItems": true
+                        },
+                        "controls": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 1,
+                          "uniqueItems": true
+                        },
+                        "coverage_scope": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "reference_id": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "template_binding": {
+                          "type": "object",
+                          "properties": {
+                            "template_id": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "parameters": {
+                              "type": "object",
+                              "properties": {
+                                "resource": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 4096
+                                },
+                                "policy_source": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 4096
+                                },
+                                "scope": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 4096
+                                },
+                                "violation_case": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 4096
+                                },
+                                "allowed_case": {
+                                  "type": "string",
+                                  "minLength": 1,
+                                  "maxLength": 4096
+                                }
+                              },
+                              "required": [
+                                "resource",
+                                "policy_source",
+                                "scope",
+                                "violation_case",
+                                "allowed_case"
+                              ],
+                              "additionalProperties": false
+                            }
+                          },
+                          "required": [
+                            "template_id",
+                            "parameters"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "required": [
+                        "property",
+                        "method",
+                        "violation_criterion",
+                        "secure_criterion",
+                        "preconditions",
+                        "controls",
+                        "coverage_scope",
+                        "reference_id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "scope_excluded": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "check_id",
+                "target_id",
+                "applicability",
+                "rationale",
+                "oracle"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          },
+          "added_cve_queries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "component_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://"
+                }
+              },
+              "required": [
+                "component_id",
+                "source_url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "revision",
+          "recorded_at",
+          "reason",
+          "added_units",
+          "added_cve_queries"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "audit_id",
+    "snapshot_sha256",
+    "catalog_sha256",
+    "inventory_complete",
+    "revisions"
+  ],
+  "additionalProperties": false
+}
