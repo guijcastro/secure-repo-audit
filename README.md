@@ -10,7 +10,7 @@ A auditoria não se limita a identificar padrões potencialmente inseguros. Ela 
 
 O `SKILL.md` é a especificação que orienta o agente responsável pela auditoria. Ele estabelece as regras de investigação, os limites de execução, a metodologia, a utilização das referências técnicas e o formato dos resultados. O agente interpreta essa especificação, identifica as tecnologias utilizadas pelo repositório e seleciona as ferramentas disponíveis e autorizadas para realizar as verificações.
 
-O projeto possui um catálogo de 387 entradas, distribuídas em 20 módulos de referência, e uma biblioteca de 16 famílias de oráculos reutilizáveis. Os módulos são consultados progressivamente, de acordo com as tecnologias e as superfícies de segurança identificadas. Todas as entradas canônicas precisam ser consideradas no planejamento, inclusive aquelas que não se aplicam ao repositório.
+O projeto possui um catálogo de 471 entradas, distribuídas em 21 módulos de referência, e uma biblioteca de 16 famílias de oráculos reutilizáveis. Os módulos são consultados progressivamente, de acordo com as tecnologias e as superfícies de segurança identificadas. Todas as entradas canônicas precisam ser consideradas no planejamento, inclusive aquelas que não se aplicam ao repositório.
 
 O módulo de plataformas gerenciadas acrescenta 84 verificações e um módulo de referência a esse catálogo, totalizando **471 entradas em 21 módulos de referência**, com as mesmas 16 famílias de oráculos.
 
